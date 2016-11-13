@@ -9,5 +9,6 @@ WIP
 * make users admins
 * change chat icon
 * trigger some outside api (amazon eco, light, countt)
+* use chat menu to trigger events
 
 
