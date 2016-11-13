@@ -2,7 +2,7 @@ WIP
 ***
 
 
-##TODO
+##Ideas
 
 * log of members actions --> send to chat by request
 * highlights admins in list
